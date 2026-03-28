@@ -1,0 +1,11 @@
+requests
+beautifulsoup4
+pandas
+numpy
+scikit-learn
+tensorflow
+statsmodels
+streamlit
+plotly
+schedule
+python-dotenv
